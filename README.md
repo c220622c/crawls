@@ -8,16 +8,12 @@
 
 ## 功能
 
-- **自动获取密钥**: 每次运行获取最新加密密钥，确保解密成功。
-- **全量支持**: 支持海关公开的所有 52 种参数类型。
-- **GUI 界面**: 易用的图形界面，支持滚动选择、全选/全不选。
-- **缓存清理**: 一键清理中间加密文件及生成的 JSON/CSV 数据。
+- **自动获取密钥**: 每次运行获取最新加密密钥
+- 图形界面
+- **缓存清理**
 
 
-
-
-
-### GUI 图形界面
+### GUI 
 
 ```bash
 python gui.py
@@ -37,7 +33,7 @@ python main.py --skip-decrypt  # 仅爬取 + 转CSV
 python main.py --skip-csv      # 仅爬取 + 解密
 ```
 
-## 数据来源
+## 部分数据类型&paramCode
 
 | 数据类型 | paramCode |
 |----------|-----------|
@@ -47,7 +43,7 @@ python main.py --skip-csv      # 仅爬取 + 解密
 | 用途 | `CusUsedTo` |
 | 物品类型 | `CusCds8ShipMaterielType` |
 
-## API 端点
+## API 
 
 - **数据接口**: `https://online.customs.gov.cn/ociswebserver/ocis/openParam/queryParamDetailPage`
 - **加密逻辑**: `https://online.customs.gov.cn/ociswebserver/menuManger`
@@ -62,7 +58,7 @@ python main.py --skip-csv      # 仅爬取 + 解密
 
 ```
 crawls/
-├── gui.py               # GUI 图形界面 (推荐)
+├── gui.py               # GUI 图形界面 
 ├── main.py              # 命令行交互界面
 ├── crawler.py           # 数据爬取
 ├── custom_crypto.py     # SM4 解密 + 自动获取密钥
