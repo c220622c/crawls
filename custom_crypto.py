@@ -1,4 +1,35 @@
 import struct
+import requests
+import re
+
+# Auto-fetch key from server
+MENUMANAGER_URL = "https://online.customs.gov.cn/ociswebserver/menuManger"
+
+_cached_key = None
+
+
+def get_latest_key():
+    """从线上 menuManger.js 获取最新密钥"""
+    global _cached_key
+
+    if _cached_key:
+        return _cached_key
+
+    try:
+        resp = requests.get(MENUMANAGER_URL, timeout=10)
+        # 匹配 MuData_KXC(str, 'KEY') 模式
+        match = re.search(r"MuData_KXC\(\w+,\s*['\"]([A-Za-z0-9]+)['\"]\)", resp.text)
+        if match:
+            _cached_key = match.group(1)
+            print(f"[INFO] 从服务器获取最新密钥: {_cached_key}")
+            return _cached_key
+        else:
+            print("[WARN] 未能从服务器获取密钥，使用默认密钥")
+            return "ZinuVXjIq9IduE3s"
+    except Exception as e:
+        print(f"[ERROR] 获取密钥失败: {e}，使用默认密钥")
+        return "ZinuVXjIq9IduE3s"
+
 
 # Custom SM4 Constants
 SBOX = [
@@ -469,7 +500,12 @@ def pkcs7_unpad(data):
     return data
 
 
-def decrypt_string(encrypted_b64, key_str="1F3uPfGyhj3uSnfW"):
+def decrypt_string(encrypted_b64, key_str=None):
+    """解密字符串，密钥自动从服务器获取"""
+    import base64
+
+    if key_str is None:
+        key_str = get_latest_key()
     import base64
 
     key_bytes = key_str.encode("utf-8")

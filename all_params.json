@@ -1,0 +1,220 @@
+{
+  "ok": true,
+  "data": [
+    {
+      "paramCode": "CusWrap",
+      "paramName": "包装种类"
+    },
+    {
+      "paramCode": "CusMappingPackagekindCode",
+      "paramName": "包装种类（对应原报关、报检）"
+    },
+    {
+      "paramCode": "SwPackType",
+      "paramName": "包装种类（运输工具、舱单）"
+    },
+    {
+      "paramCode": "CusCurr",
+      "paramName": "币制（货币）",
+      "note": "原币制代码表"
+    },
+    {
+      "paramCode": "CusTransac",
+      "paramName": "成交方式"
+    },
+    {
+      "paramCode": "CusCds8MonitorShipType",
+      "paramName": "船舶监管类型"
+    },
+    {
+      "paramCode": "SwCbzldm",
+      "paramName": "船舶种类"
+    },
+    {
+      "paramCode": "CusDistType",
+      "paramName": "地区性质"
+    },
+    {
+      "paramCode": "CusPort",
+      "paramName": "港口"
+    },
+    {
+      "paramCode": "CusMappingPortCode",
+      "paramName": "港口（对应原报关、报检）"
+    },
+    {
+      "paramCode": "SwCdsPortCode",
+      "paramName": "港口（运输工具、舱单）",
+      "note": "说明：功能代码参见https://service.unece.org/trade/locode/Service/LocodeColumn.htm#Function"
+    },
+    {
+      "paramCode": "CiqCorrelationReason",
+      "paramName": "关联理由"
+    },
+    {
+      "paramCode": "CusCountry",
+      "paramName": "国别(地区)"
+    },
+    {
+      "paramCode": "CusMappingCountryCode",
+      "paramName": "国别(地区)（对应原报关、报检）"
+    },
+    {
+      "paramCode": "CusDistrict",
+      "paramName": "国内地区"
+    },
+    {
+      "paramCode": "CusInlandPortCode",
+      "paramName": "国内口岸"
+    },
+    {
+      "paramCode": "CusCustoms",
+      "paramName": "海关关区",
+      "note": "原关区代码表"
+    },
+    {
+      "paramCode": "CusComplex",
+      "paramName": "海关税则编号(HS编码)"
+    },
+    {
+      "paramCode": "CusMappingCurrencyCode",
+      "paramName": "货币（币制）（对应原报关、报检）"
+    },
+    {
+      "paramCode": "CusMappingCurrencyCode2",
+      "paramName": "货币（币制）（国标）",
+      "note": "原货币代码表"
+    },
+    {
+      "paramCode": "CiqGoodsAttr",
+      "paramName": "货物属性"
+    },
+    {
+      "paramCode": "SwGoodsType",
+      "paramName": "货物种类（运输工具）"
+    },
+    {
+      "paramCode": "CusContaModel",
+      "paramName": "集装箱规格"
+    },
+    {
+      "paramCode": "CusMappingNormsCode",
+      "paramName": "集装箱规格（对应原报关、报检）"
+    },
+    {
+      "paramCode": "SwContaModel",
+      "paramName": "集装箱规格型号"
+    },
+    {
+      "paramCode": "CusUnit",
+      "paramName": "计量单位"
+    },
+    {
+      "paramCode": "CusTrade",
+      "paramName": "监管方式"
+    },
+    {
+      "paramCode": "CusMappingTradeCode",
+      "paramName": "监管方式（对应原报关、报检）"
+    },
+    {
+      "paramCode": "CiqCiqCode2",
+      "paramName": "监管类别名称"
+    },
+    {
+      "paramCode": "CiqCusOrganization",
+      "paramName": "检验检疫机关"
+    },
+    {
+      "paramCode": "CiqCiqCode",
+      "paramName": "检验检疫名称",
+      "note": "说明：“有效标识”项：0-有效，1-作废，2-未启用。"
+    },
+    {
+      "paramCode": "CusLcType",
+      "paramName": "结汇方式"
+    },
+    {
+      "paramCode": "SwShipAim",
+      "paramName": "来港目的（运输工具）"
+    },
+    {
+      "paramCode": "CiqLicenseE",
+      "paramName": "企业产品许可类别（出口）"
+    },
+    {
+      "paramCode": "CiqLicenseI",
+      "paramName": "企业产品许可类别（进口）"
+    },
+    {
+      "paramCode": "CusCoType",
+      "paramName": "企业性质"
+    },
+    {
+      "paramCode": "CusMerchElement",
+      "paramName": "申报要素(规格型号)",
+      "note": "说明：“是否必填”项：1-必填，0-非必填。"
+    },
+    {
+      "paramCode": "CusLicensedocu",
+      "paramName": "随附单证（监管证件）",
+      "note": "原监管证件代码表"
+    },
+    {
+      "paramCode": "CiqDangerPackType",
+      "paramName": "危包规格"
+    },
+    {
+      "paramCode": "CusCds8ShipMaterielType",
+      "paramName": "物品类型"
+    },
+    {
+      "paramCode": "SwSex",
+      "paramName": "性别"
+    },
+    {
+      "paramCode": "CusUsedTo",
+      "paramName": "用途"
+    },
+    {
+      "paramCode": "CiqOriginPlace",
+      "paramName": "原产地区"
+    },
+    {
+      "paramCode": "CusTransf",
+      "paramName": "运输方式"
+    },
+    {
+      "paramCode": "CusMappingTransportCode",
+      "paramName": "运输方式（对应原报关、报检）"
+    },
+    {
+      "paramCode": "CusCds8ParaTransportType",
+      "paramName": "运输方式（国标）"
+    },
+    {
+      "paramCode": "CusLevymode",
+      "paramName": "征减免税方式"
+    },
+    {
+      "paramCode": "CusLevytype",
+      "paramName": "征免性质"
+    },
+    {
+      "paramCode": "SwCertificateType",
+      "paramName": "证件类型"
+    },
+    {
+      "paramCode": "SwZwwCbygzwdm",
+      "paramName": "职务"
+    },
+    {
+      "paramCode": "CusQualAdDivCode",
+      "paramName": "中华人民共和国行政区划"
+    },
+    {
+      "paramCode": "CusCiferHsCiqCodeV",
+      "paramName": "注册食品产品信息编码"
+    }
+  ]
+}
