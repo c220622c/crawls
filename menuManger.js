@@ -1,558 +1,978 @@
- function a0_0x4bdb() {
-    var _0x232e27 = ['khEoj', 'IZQra', 'kcBUR', 'log', '21280QqmUxj', 'PqKND', 'tIwHA', 'tTuzz', 'push', 'reverse', 'pop', '40254AstORu', '16271277rPeHwt', 'MOEGp', 'BGSOk', 'NNNXI', '07jVbaQsoHi8G1zq', 'axFne', 'NaewF', '10BPuKfQ', 'toByteArray', 'search', 'AfXHW', 'return\x20(function()\x20', 'hCdRV', 'zOfzi', 'zUCWk', 'isPadding', 'qcgol', 'hZuxa', 'SxSWc', '2730354VfvJRV', 'xAHyB', '{}.constructor(\x22return\x20this\x22)(\x20)', 'lwNTa', 'ODBBT', 'irkTf', 'jYsVF', 'console', 'table', 'charCodeAt', 'fYWSu', 'SaSUF', 'fRCrn', 'VUeiS', '63FJtNRX', 'jZOcc', 'vFDlr', 'toString', 'kSKrv', 'mode', 'DFYMn', 'prototype', 'apply', 'concat', '133SleKnn', 'length', 'warn', 'ERfWT', 'constructor', 'QBplA', '25yhYrjd', 'tiSre', 'FASbM', 'AfQez', 'aUJoE', 'ctx\x20is\x20null!', 'NGQaf', 'input\x20is\x20null!', 'QWFNZ', 'pFkNq', '(((.+)+)+)+$', 'UpDoy', 'nQRQN', 'ohEVR', 'NHXQh', 'kMJRV', 'cWahB', 'Guxwd', 'fQihH', 'qcNVZ', 'hcypX', 'bind', 'uHdKs', 'BaATo', 'YSDyK', 'MMFuy', 'byteLength', 'BCorI', '502420jLnIKW', 'DKKEY', 'itmUQ', '6486210XJbflz', 'fromCharCode', 'yBXdY', 'saEJd', 'CJaPK', '513168shquDm', 'dCRaZ', 'qIrif', 'SpyMp', 'GctFI'];
-    a0_0x4bdb = function() {
-        return _0x232e27;
-    }
-    ;
-    return a0_0x4bdb();
+function getStringArray() {
+  var stringArray = [
+    "khEoj",
+    "IZQra",
+    "kcBUR",
+    "log",
+    "21280QqmUxj",
+    "PqKND",
+    "tIwHA",
+    "tTuzz",
+    "push",
+    "reverse",
+    "pop",
+    "40254AstORu",
+    "16271277rPeHwt",
+    "MOEGp",
+    "BGSOk",
+    "NNNXI",
+    "07jVbaQsoHi8G1zq",
+    "axFne",
+    "NaewF",
+    "10BPuKfQ",
+    "toByteArray",
+    "search",
+    "AfXHW",
+    "return\x20(function)\x20",
+    "hCdRV",
+    "zOfzi",
+    "zUCWk",
+    "isPadding",
+    "qcgol",
+    "hZuxa",
+    "SxSWc",
+    "2730354VfvJRV",
+    "xAHyB",
+    "{}.constructor(\x22return\x20this\x22)(\x20)",
+    "lwNTa",
+    "ODBBT",
+    "irkTf",
+    "jYsVF",
+    "console",
+    "table",
+    "charCodeAt",
+    "fYWSu",
+    "SaSUF",
+    "fRCrn",
+    "VUeiS",
+    "63FJtNRX",
+    "jZOcc",
+    "vFDlr",
+    "toString",
+    "kSKrv",
+    "mode",
+    "DFYMn",
+    "prototype",
+    "apply",
+    "concat",
+    "133SleKnn",
+    "length",
+    "warn",
+    "ERfWT",
+    "constructor",
+    "QBplA",
+    "25yhYrjd",
+    "tiSre",
+    "FASbM",
+    "AfQez",
+    "aUJoE",
+    "ctx\x20is\x20null!",
+    "NGQaf",
+    "input\x20is\x20null!",
+    "QWFNZ",
+    "pFkNq",
+    "(((.+)+)+)+$",
+    "UpDoy",
+    "nQRQN",
+    "ohEVR",
+    "NHXQh",
+    "kMJRV",
+    "cWahB",
+    "Guxwd",
+    "fQihH",
+    "qcNVZ",
+    "hcypX",
+    "bind",
+    "uHdKs",
+    "BaATo",
+    "YSDyK",
+    "MMFuy",
+    "byteLength",
+    "BCorI",
+    "502420jLnIKW",
+    "DKKEY",
+    "itmUQ",
+    "6486210XJbflz",
+    "fromCharCode",
+    "yBXdY",
+    "saEJd",
+    "CJaPK",
+    "513168shquDm",
+    "dCRaZ",
+    "qIrif",
+    "SpyMp",
+    "GctFI",
+  ];
+  getStringArray = function () {
+    return stringArray;
+  };
+  return getStringArray();
 }
-function a0_0xf422(_0x27bdf7, _0x3babec) {
-    var _0x2008bc = a0_0x4bdb();
-    return a0_0xf422 = function(_0xbae88c, _0x2d2266) {
-        _0xbae88c = _0xbae88c - 0x6d;
-        var _0x3f11cc = _0x2008bc[_0xbae88c];
-        return _0x3f11cc;
-    }
-    ,
-    a0_0xf422(_0x27bdf7, _0x3babec);
+function getString(index, dummy) {
+  var arr = getStringArray();
+  return (
+    (getString = function (idx, unused) {
+      idx = idx - 0x6d;
+      var val = arr[idx];
+      return val;
+    }),
+    getString(index, dummy)
+  );
 }
-(function(_0x2fc5c1, _0x2f0105) {
-    var _0x4ddd07 = a0_0xf422
-      , _0x1b432b = _0x2fc5c1();
-    while (!![]) {
-        try {
-            var _0x5730c2 = parseInt(_0x4ddd07(0xba)) / 0x1 * (parseInt(_0x4ddd07(0xc9)) / 0x2) + parseInt(_0x4ddd07(0x6f)) / 0x3 + parseInt(_0x4ddd07(0xa9)) / 0x4 * (parseInt(_0x4ddd07(0x8d)) / 0x5) + -parseInt(_0x4ddd07(0xc1)) / 0x6 * (-parseInt(_0x4ddd07(0x87)) / 0x7) + -parseInt(_0x4ddd07(0xb1)) / 0x8 * (parseInt(_0x4ddd07(0x7d)) / 0x9) + parseInt(_0x4ddd07(0xac)) / 0xa + -parseInt(_0x4ddd07(0xc2)) / 0xb;
-            if (_0x5730c2 === _0x2f0105)
-                break;
-            else
-                _0x1b432b['push'](_0x1b432b['shift']());
-        } catch (_0x2a3b4b) {
-            _0x1b432b['push'](_0x1b432b['shift']());
-        }
+((function (getArr, targetValue) {
+  var getString = getString,
+    arr = getArr();
+  while (!![]) {
+    try {
+      var calc =
+        (parseInt(getString(0xba)) / 0x1) * (parseInt(getString(0xc9)) / 0x2) +
+        parseInt(getString(0x6f)) / 0x3 +
+        (parseInt(getString(0xa9)) / 0x4) * (parseInt(getString(0x8d)) / 0x5) +
+        (-parseInt(getString(0xc1)) / 0x6) *
+          (-parseInt(getString(0x87)) / 0x7) +
+        (-parseInt(getString(0xb1)) / 0x8) * (parseInt(getString(0x7d)) / 0x9) +
+        parseInt(getString(0xac)) / 0xa +
+        -parseInt(getString(0xc2)) / 0xb;
+      if (calc === targetValue) break;
+      else arr["push"](arr["shift"]());
+    } catch (e) {
+      arr["push"](arr["shift"]());
     }
-}(a0_0x4bdb, 0x78376),
-!(function() {
-    var _0x9bfe18 = a0_0xf422
-      , _0x3b243d = {
-        'jZOcc': function(_0x256a0b, _0x4915ad) {
-            return _0x256a0b === _0x4915ad;
+  }
+})(getStringArray, 0x78376),
+  !(function () {
+    var getString = getString,
+      helpers = {
+        jZOcc: function (a, b) {
+          return a === b;
         },
-        'fYWSu': function(_0x34fe40, _0x18377b) {
-            return _0x34fe40 >> _0x18377b;
+        fYWSu: function (a, b) {
+          return a >> b;
         },
-        'FASbM': _0x9bfe18(0xb0),
-        'hZuxa': function(_0x2a3c29, _0x2ab673) {
-            return _0x2a3c29 < _0x2ab673;
+        FASbM: getString(0xb0),
+        hZuxa: function (a, b) {
+          return a < b;
         },
-        'BIAfL': function(_0x3a2a5a, _0x18cfc7, _0x6095a2) {
-            return _0x3a2a5a(_0x18cfc7, _0x6095a2);
+        BIAfL: function (fn, a, b) {
+          return fn(a, b);
         },
-        'BGSOk': 'uHdKs',
-        'axFne': function(_0x3bb303, _0x6831d6) {
-            return _0x3bb303 + _0x6831d6;
+        BGSOk: "uHdKs",
+        axFne: function (a, b) {
+          return a + b;
         },
-        'MMFuy': _0x9bfe18(0x89),
-        'zUCWk': function(_0x2298a5, _0x5aaa62) {
-            return _0x2298a5 !== _0x5aaa62;
+        MMFuy: getString(0x89),
+        zUCWk: function (a, b) {
+          return a !== b;
         },
-        'tiSre': 'mjwtK',
-        'dCRaZ': function(_0xc6a697, _0x50830e) {
-            return _0xc6a697 | _0x50830e;
+        tiSre: "mjwtK",
+        dCRaZ: function (a, b) {
+          return a | b;
         },
-        'AfXHW': function(_0x74a8a2, _0x50b798) {
-            return _0x74a8a2 & _0x50b798;
+        AfXHW: function (a, b) {
+          return a & b;
         },
-        'wuiKL': function(_0xfcb790, _0x5753fa) {
-            return _0xfcb790 << _0x5753fa;
+        wuiKL: function (a, b) {
+          return a << b;
         },
-        'rLPWR': function(_0x3ee7ef, _0x532b08) {
-            return _0x3ee7ef & _0x532b08;
+        rLPWR: function (a, b) {
+          return a & b;
         },
-        'AfQez': function(_0x2fd0eb, _0x467924) {
-            return _0x2fd0eb + _0x467924;
+        AfQez: function (a, b) {
+          return a + b;
         },
-        'GctFI': function(_0x582000, _0x5a85c6) {
-            return _0x582000 - _0x5a85c6;
+        GctFI: function (a, b) {
+          return a - b;
         },
-        'jYsVF': function(_0x5b0b57, _0x394146) {
-            return _0x5b0b57 & _0x394146;
+        jYsVF: function (a, b) {
+          return a & b;
         },
-        'nQRQN': function(_0x2be872, _0x4d01a3) {
-            return _0x2be872 + _0x4d01a3;
+        nQRQN: function (a, b) {
+          return a + b;
         },
-        'RhYtT': function(_0x164f27, _0x2ee23b) {
-            return _0x164f27 ^ _0x2ee23b;
+        RhYtT: function (a, b) {
+          return a ^ b;
         },
-        'NNNXI': function(_0x2bef92, _0x37b1f8, _0x1e147a, _0x46bc8c) {
-            return _0x2bef92(_0x37b1f8, _0x1e147a, _0x46bc8c);
+        NNNXI: function (fn, a, b, c) {
+          return fn(a, b, c);
         },
-        'fQihH': function(_0x5268a5, _0x2a461e) {
-            return _0x5268a5 <= _0x2a461e;
+        fQihH: function (a, b) {
+          return a <= b;
         },
-        'cWahB': function(_0x101d4e, _0x31c530) {
-            return _0x101d4e & _0x31c530;
+        cWahB: function (a, b) {
+          return a & b;
         },
-        'qcgol': function(_0x179169, _0x217dff) {
-            return _0x179169 | _0x217dff;
+        qcgol: function (a, b) {
+          return a | b;
         },
-        'saEJd': function(_0x11070c, _0x558acd) {
-            return _0x11070c == _0x558acd;
+        saEJd: function (a, b) {
+          return a == b;
         },
-        'BCorI': _0x9bfe18(0x94),
-        'itmUQ': function(_0x30c633, _0x246d95) {
-            return _0x30c633 + _0x246d95;
+        BCorI: getString(0x94),
+        itmUQ: function (a, b) {
+          return a + b;
         },
-        'AaKfN': function(_0x2989d0, _0x58f7b5) {
-            return _0x2989d0 + _0x58f7b5;
+        AaKfN: function (a, b) {
+          return a + b;
         },
-        'HybxM': function(_0x2bb32f, _0x4fe057) {
-            return _0x2bb32f + _0x4fe057;
+        HybxM: function (a, b) {
+          return a + b;
         },
-        'irkTf': function(_0x2d4cf3, _0x45fa07) {
-            return _0x2d4cf3 < _0x45fa07;
+        irkTf: function (a, b) {
+          return a < b;
         },
-        'pFkNq': function(_0xaeb2f7, _0x37c83e) {
-            return _0xaeb2f7(_0x37c83e);
+        pFkNq: function (fn, a) {
+          return fn(a);
         },
-        'kMJRV': function(_0x3b06e8) {
-            return _0x3b06e8();
-        }
-    }
-      , _0x211617 = (function() {
-        var _0x3d4fbe = !![];
-        return function(_0x6f06f2, _0x1ce642) {
-            var _0x2ee909 = _0x3d4fbe ? function() {
-                var _0x317d20 = a0_0xf422;
-                if (_0x1ce642) {
-                    var _0x458df3 = _0x1ce642[_0x317d20(0x85)](_0x6f06f2, arguments);
-                    return _0x1ce642 = null,
-                    _0x458df3;
+        kMJRV: function (fn) {
+          return fn();
+        },
+      },
+      createStub1 = (function () {
+        var flag = !![];
+        return function (target, context) {
+          var stub = flag
+            ? function () {
+                var getString = getString;
+                if (context) {
+                  var result = context[getString(0x85)](
+                    target,
+                    arguments,
+                  );
+                  return ((context = null), result);
                 }
-            }
-            : function() {}
-            ;
-            return _0x3d4fbe = ![],
-            _0x2ee909;
-        }
-        ;
-    }())
-      , _0x1680a6 = _0x211617(this, function() {
-        var _0x2bc4e1 = _0x9bfe18;
-        if (_0x3b243d['jZOcc'](_0x2bc4e1(0x93), _0x2bc4e1(0x91)))
-            _0x472a90 = _0x25f2ed;
-        else
-            return _0x1680a6['toString']()[_0x2bc4e1(0xcb)](_0x2bc4e1(0x97))[_0x2bc4e1(0x80)]()[_0x2bc4e1(0x8b)](_0x1680a6)[_0x2bc4e1(0xcb)](_0x2bc4e1(0x97));
-    });
-    _0x1680a6();
-    var _0x59e1a9 = (function() {
-        var _0x330a29 = _0x9bfe18
-          , _0x2f51db = {
-            'UpDoy': function(_0x203a22, _0x5072ff) {
-                return _0x203a22 === _0x5072ff;
-            },
-            'SpyMp': function(_0x35fcad, _0x3d6562) {
-                return _0x3b243d['fYWSu'](_0x35fcad, _0x3d6562);
-            },
-            'ERfWT': function(_0x5da8e8, _0x557e8e) {
-                return _0x5da8e8 & _0x557e8e;
-            }
+              }
+            : function () {};
+          return ((flag = ![]), stub);
         };
-        if (_0x3b243d[_0x330a29(0x8f)] !== 'ZLlXL') {
-            var _0xe929f = !![];
-            return function(_0x5548ee, _0x4d3b1a) {
-                var _0x21c450 = _0x330a29;
-                if (_0x2f51db[_0x21c450(0x98)](_0x21c450(0x70), _0x21c450(0x70))) {
-                    var _0x576ce4 = _0xe929f ? function() {
-                        var _0x3381b1 = _0x21c450;
-                        if (_0x4d3b1a) {
-                            var _0x38f892 = _0x4d3b1a[_0x3381b1(0x85)](_0x5548ee, arguments);
-                            return _0x4d3b1a = null,
-                            _0x38f892;
-                        }
+      })(),
+      debuggerCheck1 = createStub1(this, function () {
+        var getString = getString;
+        if (helpers["jZOcc"](getString(0x93), getString(0x91)))
+          dummyVar = dummyVal;
+        else
+          return debuggerCheck1["toString"]()
+            [getString(0xcb)](getString(0x97))
+            [getString(0x80)]()
+            [getString(0x8b)](debuggerCheck1)
+            [getString(0xcb)](getString(0x97));
+      });
+    debuggerCheck1();
+    var createStub2 = (function () {
+        var getString = getString,
+          innerHelpers = {
+            UpDoy: function (a, b) {
+              return a === b;
+            },
+            SpyMp: function (a, b) {
+              return helpers["fYWSu"](a, b);
+            },
+            ERfWT: function (a, b) {
+              return a & b;
+            },
+          };
+        if (helpers[getString(0x8f)] !== "ZLlXL") {
+          var flag = !![];
+          return function (target, context) {
+            var getString = getString;
+            if (innerHelpers[getString(0x98)](getString(0x70), getString(0x70))) {
+              var stub = flag
+                ? function () {
+                    var getString = getString;
+                    if (context) {
+                      var result = context[getString(0x85)](
+                        target,
+                        arguments,
+                      );
+                      return ((context = null), result);
                     }
-                    : function() {}
-                    ;
-                    return _0xe929f = ![],
-                    _0x576ce4;
-                } else
-                    _0x3763db = _0x3764bc(_0x21c450(0xcd) + _0x21c450(0x71) + ');')();
-            }
-            ;
+                  }
+                : function () {};
+              return ((flag = ![]), stub);
+            } else
+              dummyVar = dummyFunc(getString(0xcd) + getString(0x71) + ");")();
+          };
         } else
-            _0x1ff04c[_0x24f6ea] = 0xff & _0x2f51db[_0x330a29(0xb4)](_0x380f91, 0x18),
-            _0x3ac6cc[_0x38f924 + 0x1] = 0xff & _0x238109 >> 0x10,
-            _0x8ccf84[_0x4d97d5 + 0x2] = _0x2f51db[_0x330a29(0x8a)](0xff, _0x555f86 >> 0x8),
-            _0x49dcca[_0x4dc03e + 0x3] = _0x2f51db['ERfWT'](0xff, _0x243a0a);
-    }())
-      , _0x24d3b2 = _0x59e1a9(this, function() {
-        var _0x1cbe9e = _0x9bfe18;
-        if (_0x3b243d[_0x1cbe9e(0x7e)](_0x1cbe9e(0x7b), _0x1cbe9e(0x7b))) {
-            var _0x5113d7 = function() {
-                var _0x38b7e6 = _0x1cbe9e, _0x5642e9 = {
-                    'iJgev': function(_0xd3910e, _0x9c762f) {
-                        var _0xc1e875 = a0_0xf422;
-                        return _0x3b243d[_0xc1e875(0x6d)](_0xd3910e, _0x9c762f);
-                    },
-                    'Guxwd': function(_0x398e31, _0x5c95eb, _0x5d9efc) {
-                        return _0x3b243d['BIAfL'](_0x398e31, _0x5c95eb, _0x5d9efc);
-                    },
-                    'qcNVZ': function(_0x1a55ac, _0x1e412c) {
-                        return _0x1a55ac ^ _0x1e412c;
-                    },
-                    'QWFNZ': function(_0x17ea19, _0x3d6fb3) {
-                        return _0x17ea19 + _0x3d6fb3;
-                    },
-                    'URLuG': function(_0x5659f9, _0x41724b) {
-                        return _0x5659f9(_0x41724b);
-                    },
-                    'SxSWc': function(_0x1f586c, _0x45066d) {
-                        return _0x1f586c(_0x45066d);
-                    }
-                }, _0x316a95;
-                try {
-                    if (_0x3b243d['jZOcc'](_0x3b243d[_0x38b7e6(0xc4)], _0x38b7e6(0xa3)))
-                        _0x316a95 = Function(_0x3b243d[_0x38b7e6(0xc7)]('return\x20(function()\x20', _0x38b7e6(0x71)) + ');')();
-                    else {
-                        for (var _0x13093d = '', _0x3a655e = new _0x3673bf(_0xc3b658), _0x572c63 = _0x3a655e[_0x38b7e6(0xa7)], _0x1517bc = 0x0; _0x5642e9['iJgev'](_0x1517bc, _0x572c63); _0x1517bc++)
-                            _0x13093d += _0x17c487['fromCharCode'](_0x3a655e[_0x1517bc]);
-                        return _0x4a261b(_0x53aab4(_0x13093d));
-                    }
-                } catch (_0x53aed5) {
-                    'OwbaQ' === _0x38b7e6(0xce) ? (null == _0x312e21 && _0x5642e9['URLuG'](_0x23cf01, _0x38b7e6(0x92)),
-                    null != _0x1fa0bf && 0x10 == _0x334779[_0x38b7e6(0x88)] || _0x5642e9[_0x38b7e6(0x6e)](_0x3e10f2, 'yh\x20error!'),
-                    function(_0x1ae35d, _0x41e623) {
-                        var _0x127dc4 = _0x38b7e6, _0x188338, _0x30a3f0, _0x3781b4, _0x14dda3, _0xb3fb79 = new _0x18e457(0x4), _0x36fced = new _0x51b8ef(0x24), _0x51e4b4 = 0x0;
-                        for (_0xb3fb79[0x0] = _0x41119c(_0x41e623, 0x0),
-                        _0xb3fb79[0x1] = _0x5642e9['Guxwd'](_0x319a04, _0x41e623, 0x4),
-                        _0xb3fb79[0x2] = _0x5642e9[_0x127dc4(0x9e)](_0x2efac8, _0x41e623, 0x8),
-                        _0xb3fb79[0x3] = _0x17bad4(_0x41e623, 0xc),
-                        _0x36fced[0x0] = _0xb3fb79[0x0] ^ _0x158cf9[0x0],
-                        _0x36fced[0x1] = _0xb3fb79[0x1] ^ _0x4d0192[0x1],
-                        _0x36fced[0x2] = _0xb3fb79[0x2] ^ _0x453650[0x2],
-                        _0x36fced[0x3] = _0x5642e9[_0x127dc4(0xa0)](_0xb3fb79[0x3], _0x403249[0x3]); _0x51e4b4 < 0x20; _0x51e4b4++)
-                            _0x36fced[_0x51e4b4 + 0x4] = _0x36fced[_0x51e4b4] ^ (_0x188338 = _0x36fced[_0x51e4b4 + 0x1] ^ _0x36fced[_0x51e4b4 + 0x2] ^ _0x36fced[_0x5642e9[_0x127dc4(0x95)](_0x51e4b4, 0x3)] ^ _0x54b98c[_0x51e4b4],
-                            _0x14dda3 = void 0x0,
-                            _0x3781b4 = new _0x5646f7(0x4),
-                            _0x14dda3 = new _0xdef6f(0x4),
-                            _0x49b5f0(_0x188338, _0x3781b4, 0x0),
-                            _0x14dda3[0x0] = _0xc8a50c(_0x3781b4[0x0]),
-                            _0x14dda3[0x1] = _0x5642e9['URLuG'](_0x3c9480, _0x3781b4[0x1]),
-                            _0x14dda3[0x2] = _0x3e320c(_0x3781b4[0x2]),
-                            _0x14dda3[0x3] = _0x2bdb7c(_0x3781b4[0x3]),
-                            (_0x30a3f0 = _0x1069e2(_0x14dda3, 0x0)) ^ _0x5642e9[_0x127dc4(0x9e)](_0x2ada48, _0x30a3f0, 0xd) ^ _0x33f3e6(_0x30a3f0, 0x17)),
-                            _0x1ae35d[_0x51e4b4] = _0x36fced[_0x51e4b4 + 0x4];
-                    }(_0x2fa2c7['sk'], _0x1d7910),
-                    _0xeb6af1['sk'] = _0x116b74['sk'][_0x38b7e6(0xbf)]()) : _0x316a95 = window;
+          ((dummyArr[dummyIdx] =
+            0xff & innerHelpers[getString(0xb4)](dummyVal, 0x18)),
+            (dummyArr[dummyIdx + 0x1] = 0xff & (dummyVal >> 0x10)),
+            (dummyArr[dummyIdx + 0x2] = innerHelpers[getString(0x8a)](
+              0xff,
+              dummyVal >> 0x8,
+            )),
+            (dummyArr[dummyIdx + 0x3] = innerHelpers["ERfWT"](0xff, dummyVal)));
+      })(),
+      debuggerCheck2 = createStub2(this, function () {
+        var getString = getString;
+        if (helpers[getString(0x7e)](getString(0x7b), getString(0x7b))) {
+          var getGlobal = function () {
+              var getString = getString,
+                globalHelpers = {
+                  iJgev: function (a, b) {
+                    var getString = getString;
+                    return helpers[getString(0x6d)](a, b);
+                  },
+                  Guxwd: function (fn, a, b) {
+                    return helpers["BIAfL"](fn, a, b);
+                  },
+                  qcNVZ: function (a, b) {
+                    return a ^ b;
+                  },
+                  QWFNZ: function (a, b) {
+                    return a + b;
+                  },
+                  URLuG: function (fn, a) {
+                    return fn(a);
+                  },
+                  SxSWc: function (fn, a) {
+                    return fn(a);
+                  },
+                },
+                globalObj;
+              try {
+                if (
+                  helpers["jZOcc"](
+                    helpers[getString(0xc4)],
+                    getString(0xa3),
+                  )
+                )
+                  globalObj = Function(
+                    helpers[getString(0xc7)](
+                      "return\x20(function)\x20",
+                      getString(0x71),
+                    ) + ");",
+                  )();
+                else {
+                  for (
+                    var str = "",
+                      bytes = new dummyArr(dummyVal),
+                      len = bytes[getString(0xa7)],
+                      i = 0x0;
+                    globalHelpers["iJgev"](i, len);
+                    i++
+                  )
+                    str += dummyArr["fromCharCode"](
+                      bytes[i],
+                    );
+                  return dummyFunc(dummyFunc(str));
                 }
-                return _0x316a95;
+              } catch (e) {
+                "OwbaQ" === getString(0xce)
+                  ? (null == dummyVal &&
+                      globalHelpers["URLuG"](dummyFunc, getString(0x92)),
+                    (null != dummyVal && 0x10 == dummyArr[getString(0x88)]) ||
+                      globalHelpers[getString(0x6e)](dummyFunc, "yh\x20error!"),
+                    (function (skArr, keyBytes) {
+                      var getString = getString,
+                        w0, w1, w2, w3, temp,
+                        outBlock = new dummyArr(0x4),
+                        state = new dummyArr(0x24),
+                        i = 0x0;
+                      for (
+                        outBlock[0x0] = dummyFunc(keyBytes, 0x0),
+                          outBlock[0x1] = globalHelpers["Guxwd"](
+                            dummyFunc,
+                            keyBytes,
+                            0x4,
+                          ),
+                          outBlock[0x2] = globalHelpers[getString(0x9e)](
+                            dummyFunc,
+                            keyBytes,
+                            0x8,
+                          ),
+                          outBlock[0x3] = dummyFunc(keyBytes, 0xc),
+                          state[0x0] = outBlock[0x0] ^ dummyConst[0x0],
+                          state[0x1] = outBlock[0x1] ^ dummyConst[0x1],
+                          state[0x2] = outBlock[0x2] ^ dummyConst[0x2],
+                          state[0x3] = globalHelpers[getString(0xa0)](
+                            outBlock[0x3],
+                            dummyConst[0x3],
+                          );
+                        i < 0x20;
+                        i++
+                      )
+                        ((state[i + 0x4] =
+                          state[i] ^
+                          ((temp =
+                            state[i + 0x1] ^
+                            state[i + 0x2] ^
+                            state[
+                              globalHelpers[getString(0x95)](i, 0x3)
+                            ] ^
+                            rk[i]),
+                          (dummyVal = void 0x0),
+                          (w2 = new dummyArr(0x4)),
+                          (dummyVal = new dummyArr(0x4)),
+                          dummyFunc(temp, w2, 0x0),
+                          (dummyVal[0x0] = sbox(w2[0x0])),
+                          (dummyVal[0x1] = globalHelpers["URLuG"](
+                            dummyFunc,
+                            w2[0x1],
+                          )),
+                          (dummyVal[0x2] = dummyFunc(w2[0x2])),
+                          (dummyVal[0x3] = dummyFunc(w2[0x3])),
+                          (w1 = rotl(dummyVal, 0x0)) ^
+                            globalHelpers[getString(0x9e)](
+                              rotl,
+                              w1,
+                              0xd,
+                            ) ^
+                            rotl(w1, 0x17))),
+                          (skArr[i] = state[i + 0x4]));
+                    })(dummyArr["sk"], keyBytes),
+                    (dummyArr["sk"] = dummyArr["sk"][getString(0xbf)]()))
+                  : (globalObj = window);
+              }
+              return globalObj;
+            },
+            globalObj = getGlobal(),
+            consoleObj = (globalObj[getString(0x76)] =
+              globalObj[getString(0x76)] || {}),
+            methods = [
+              getString(0xb9),
+              helpers[getString(0xa6)],
+              "info",
+              "error",
+              "exception",
+              getString(0x77),
+              "trace",
+            ];
+          for (
+            var i = 0x0;
+            i < methods[getString(0x88)];
+            i++
+          ) {
+            if (
+              helpers[getString(0xd0)](
+                helpers[getString(0x8e)],
+                helpers["tiSre"],
+              )
+            ) {
+              var result = dummyFunc[getString(0x85)](dummyTarget, arguments);
+              return ((dummyContext = null), result);
+            } else {
+              var stub =
+                  createStub2[getString(0x8b)][getString(0x84)]["bind"](
+                    createStub2,
+                  ),
+                methodName = methods[i],
+                originalMethod = consoleObj[methodName] || stub;
+              ((stub["__proto__"] = createStub2[getString(0xa2)](createStub2)),
+                (stub[getString(0x80)] =
+                  originalMethod[getString(0x80)]["bind"](originalMethod)),
+                (consoleObj[methodName] = stub));
             }
-              , _0x25742b = _0x5113d7()
-              , _0x5a176d = _0x25742b[_0x1cbe9e(0x76)] = _0x25742b[_0x1cbe9e(0x76)] || {}
-              , _0x2e08c8 = [_0x1cbe9e(0xb9), _0x3b243d[_0x1cbe9e(0xa6)], 'info', 'error', 'exception', _0x1cbe9e(0x77), 'trace'];
-            for (var _0xb2bb3c = 0x0; _0xb2bb3c < _0x2e08c8[_0x1cbe9e(0x88)]; _0xb2bb3c++) {
-                if (_0x3b243d[_0x1cbe9e(0xd0)](_0x3b243d[_0x1cbe9e(0x8e)], _0x3b243d['tiSre'])) {
-                    var _0x10874f = _0x23ec04[_0x1cbe9e(0x85)](_0x31895c, arguments);
-                    return _0x565e26 = null,
-                    _0x10874f;
-                } else {
-                    var _0x395ddb = _0x59e1a9[_0x1cbe9e(0x8b)][_0x1cbe9e(0x84)]['bind'](_0x59e1a9)
-                      , _0x10011d = _0x2e08c8[_0xb2bb3c]
-                      , _0x34c835 = _0x5a176d[_0x10011d] || _0x395ddb;
-                    _0x395ddb['__proto__'] = _0x59e1a9[_0x1cbe9e(0xa2)](_0x59e1a9),
-                    _0x395ddb[_0x1cbe9e(0x80)] = _0x34c835[_0x1cbe9e(0x80)]['bind'](_0x34c835),
-                    _0x5a176d[_0x10011d] = _0x395ddb;
-                }
-            }
+          }
         } else
-            return _0x5542b6[_0x1cbe9e(0x80)]()[_0x1cbe9e(0xcb)](_0x1cbe9e(0x97))[_0x1cbe9e(0x80)]()['constructor'](_0x1c1caf)['search'](_0x1cbe9e(0x97));
-    });
-    _0x3b243d[_0x9bfe18(0x9c)](_0x24d3b2);
-    function _0x5910d5() {
-        var _0x2ebb1f = _0x9bfe18;
-        this[_0x2ebb1f(0x82)] = 0x0,
-        this['sk'] = new Array(0x20),
-        this[_0x2ebb1f(0xd1)] = !0x0;
+          return dummyArr[getString(0x80)]()
+            [getString(0xcb)](getString(0x97))
+            [getString(0x80)]()
+            ["constructor"](dummyVal)
+            ["search"](getString(0x97));
+      });
+    helpers[getString(0x9c)](debuggerCheck2);
+    function SM4Context() {
+      var getString = getString;
+      ((this[getString(0x82)] = 0x0),
+        (this["sk"] = new Array(0x20)),
+        (this[getString(0xd1)] = !0x0));
     }
-    function _0x3131ed(_0x5bde62, _0x78ca58) {
-        var _0x329bcb = _0x9bfe18;
-        return _0x3b243d[_0x329bcb(0xb2)]((0xff & _0x5bde62[_0x78ca58]) << 0x18, _0x3b243d[_0x329bcb(0xcc)](0xff, _0x5bde62[_0x78ca58 + 0x1]) << 0x10) | _0x3b243d['wuiKL'](_0x3b243d[_0x329bcb(0xcc)](0xff, _0x5bde62[_0x78ca58 + 0x2]), 0x8) | _0x3b243d['rLPWR'](0xff, _0x5bde62[_0x3b243d['AfQez'](_0x78ca58, 0x3)]);
+    function bytesToUint32(bytes, offset) {
+      var getString = getString;
+      return (
+        helpers[getString(0xb2)](
+          (0xff & bytes[offset]) << 0x18,
+          helpers[getString(0xcc)](0xff, bytes[offset + 0x1]) << 0x10,
+        ) |
+        helpers["wuiKL"](
+          helpers[getString(0xcc)](0xff, bytes[offset + 0x2]),
+          0x8,
+        ) |
+        helpers["rLPWR"](0xff, bytes[helpers["AfQez"](offset, 0x3)])
+      );
     }
-    function _0xb34497(_0x1df388, _0x5061c5, _0x4b523d) {
-        var _0x3603f8 = _0x9bfe18;
-        _0x5061c5[_0x4b523d] = 0xff & _0x1df388 >> 0x18,
-        _0x5061c5[_0x4b523d + 0x1] = 0xff & _0x1df388 >> 0x10,
-        _0x5061c5[_0x4b523d + 0x2] = 0xff & _0x1df388 >> 0x8,
-        _0x5061c5[_0x3b243d[_0x3603f8(0x90)](_0x4b523d, 0x3)] = 0xff & _0x1df388;
+    function uint32ToBytes(val, bytes, offset) {
+      var getString = getString;
+      ((bytes[offset] = 0xff & (val >> 0x18)),
+        (bytes[offset + 0x1] = 0xff & (val >> 0x10)),
+        (bytes[offset + 0x2] = 0xff & (val >> 0x8)),
+        (bytes[helpers[getString(0x90)](offset, 0x3)] =
+          0xff & val));
     }
-    function _0x178686(_0x386daf, _0x456f4f) {
-        var _0x1ff9f6 = _0x9bfe18;
-        return _0x3b243d[_0x1ff9f6(0xb2)](function(_0x5f4e4d, _0xfebc72) {
-            var _0x2f67bf = _0x1ff9f6;
-            if (_0x2f67bf(0xbb) === 'IMJpm')
-                this[_0x2f67bf(0x82)] = 0x0,
-                this['sk'] = new _0x10caac(0x20),
-                this['isPadding'] = !0x0;
-            else
-                return _0x5f4e4d << _0xfebc72;
-        }(_0x386daf, _0x456f4f), _0x386daf >> _0x3b243d[_0x1ff9f6(0xb5)](0x20, _0x456f4f));
+    function rotl(val, n) {
+      var getString = getString;
+      return helpers[getString(0xb2)](
+        (function (a, b) {
+          var getString = getString;
+          if (getString(0xbb) === "IMJpm")
+            ((this[getString(0x82)] = 0x0),
+              (this["sk"] = new dummyArr(0x20)),
+              (this["isPadding"] = !0x0));
+          else return a << b;
+        })(val, n),
+        val >> helpers[getString(0xb5)](0x20, n),
+      );
     }
-    var _0x4ef34b = [0xc7, 0xd3, 0x8d, 0x98, 0x4d, 0x1e, 0x8, 0x69, 0x94, 0x47, 0xf0, 0xec, 0x4b, 0x70, 0x3b, 0xc4, 0x12, 0x7b, 0x65, 0xc5, 0x47, 0xe4, 0x92, 0x38, 0x1c, 0xd9, 0x3b, 0x7d, 0x83, 0xca, 0xea, 0x18, 0x6d, 0x20, 0x64, 0xb3, 0x44, 0xa6, 0xd9, 0xd7, 0x95, 0xe0, 0xfd, 0x85, 0xd1, 0xca, 0xe9, 0xdd, 0x4f, 0x79, 0x58, 0x1f, 0xbf, 0xdd, 0x54, 0x7f, 0x64, 0xc8, 0xc8, 0x51, 0xa8, 0x72, 0x7d, 0x9, 0x4a, 0x13, 0xb4, 0x41, 0x51, 0xc7, 0xa1, 0x83, 0x35, 0x14, 0x3e, 0x59, 0x48, 0xe8, 0x58, 0xe7, 0x80, 0x9, 0xc9, 0x3e, 0x81, 0xbe, 0x16, 0xd2, 0xc8, 0x4e, 0x5a, 0x36, 0x64, 0xf2, 0x91, 0xb8, 0xc3, 0x58, 0x72, 0x2b, 0x69, 0x93, 0x3f, 0x5b, 0x9e, 0xe, 0xb2, 0x4, 0xa6, 0x89, 0xda, 0xab, 0xd, 0xa4, 0xca, 0x1b, 0xdf, 0xc7, 0x9c, 0xc2, 0xb7, 0xb1, 0xf7, 0x8b, 0x74, 0x88, 0x5c, 0xcc, 0xbb, 0x39, 0x1b, 0xc7, 0x28, 0x2e, 0xdb, 0x6a, 0x80, 0x7a, 0xbf, 0xae, 0xe6, 0x3b, 0xc2, 0x1, 0xc1, 0x74, 0x93, 0xa2, 0x37, 0xb4, 0xa6, 0x49, 0x66, 0x79, 0x6d, 0x24, 0xbe, 0xef, 0xbe, 0x93, 0x95, 0xed, 0x21, 0x40, 0xa, 0x56, 0x9c, 0x8f, 0x89, 0xd9, 0x9e, 0x1a, 0x72, 0xb2, 0xb0, 0x89, 0x54, 0x91, 0x2b, 0xde, 0xe4, 0x8a, 0xba, 0xb4, 0x9a, 0xde, 0x60, 0x2c, 0xc1, 0x14, 0x14, 0x28, 0x90, 0x5c, 0x8, 0xd4, 0x62, 0xd8, 0x95, 0x51, 0xc9, 0xa2, 0x72, 0x47, 0xf0, 0xb2, 0xb6, 0x34, 0x31, 0xe0, 0x2c, 0x53, 0x3f, 0xa8, 0xc5, 0xe5, 0x36, 0xef, 0x34, 0xf4, 0x21, 0x7e, 0xde, 0xc4, 0x54, 0x3e, 0x6a, 0xc2, 0x73, 0xac, 0xb5, 0xce, 0x19, 0xe7, 0xdd, 0xa7, 0x63, 0x96, 0x4a, 0x97, 0xb2, 0xaa, 0x4, 0xb6, 0xc2, 0x50, 0xc0, 0x29, 0x4, 0xbc, 0x33, 0xf, 0x2b, 0x58, 0xef, 0xdd]
-      , _0xe018f = [0x163f29f8, 0x62874935, 0x55a4ee2b, 0x537f6bb0, 0x5cece99d, 0x962392c5, 0x229e1fef, 0x1c70ef8b, 0x7e9f2781, 0xdfdaf135, 0xf568e731, 0xea1ea917, 0x7ff9bc, 0x4dc8fa2f, 0xaa5ef1ef, 0x7ff1f8e3, 0x2a82c33e, 0xecd901f2, 0x41246414, 0xc3b093c0, 0xb8d080e, 0x2b5a94bd, 0xf27c6f7a, 0xd22b0f36, 0x2e45d880, 0x5a6c5d80, 0xea1cb4d7, 0x16f446fb, 0x1542e32b, 0x878e50e1, 0xbd45321e, 0xf5ea4603]
-      , _0x44b869 = [0x57c4ff78, 0xa8f18ae4, 0xd2f1fce5, 0x340be533];
-    function _0x14b674(_0x25c2dd) {
-        var _0x5d21de = _0x9bfe18;
-        return _0x4ef34b[_0x3b243d[_0x5d21de(0x75)](0xff, _0x25c2dd)];
+    var sbox = [
+        0xc7, 0xd3, 0x8d, 0x98, 0x4d, 0x1e, 0x8, 0x69, 0x94, 0x47, 0xf0, 0xec,
+        0x4b, 0x70, 0x3b, 0xc4, 0x12, 0x7b, 0x65, 0xc5, 0x47, 0xe4, 0x92, 0x38,
+        0x1c, 0xd9, 0x3b, 0x7d, 0x83, 0xca, 0xea, 0x18, 0x6d, 0x20, 0x64, 0xb3,
+        0x44, 0xa6, 0xd9, 0xd7, 0x95, 0xe0, 0xfd, 0x85, 0xd1, 0xca, 0xe9, 0xdd,
+        0x4f, 0x79, 0x58, 0x1f, 0xbf, 0xdd, 0x54, 0x7f, 0x64, 0xc8, 0xc8, 0x51,
+        0xa8, 0x72, 0x7d, 0x9, 0x4a, 0x13, 0xb4, 0x41, 0x51, 0xc7, 0xa1, 0x83,
+        0x35, 0x14, 0x3e, 0x59, 0x48, 0xe8, 0x58, 0xe7, 0x80, 0x9, 0xc9, 0x3e,
+        0x81, 0xbe, 0x16, 0xd2, 0xc8, 0x4e, 0x5a, 0x36, 0x64, 0xf2, 0x91, 0xb8,
+        0xc3, 0x58, 0x72, 0x2b, 0x69, 0x93, 0x3f, 0x5b, 0x9e, 0xe, 0xb2, 0x4,
+        0xa6, 0x89, 0xda, 0xab, 0xd, 0xa4, 0xca, 0x1b, 0xdf, 0xc7, 0x9c, 0xc2,
+        0xb7, 0xb1, 0xf7, 0x8b, 0x74, 0x88, 0x5c, 0xcc, 0xbb, 0x39, 0x1b, 0xc7,
+        0x28, 0x2e, 0xdb, 0x6a, 0x80, 0x7a, 0xbf, 0xae, 0xe6, 0x3b, 0xc2, 0x1,
+        0xc1, 0x74, 0x93, 0xa2, 0x37, 0xb4, 0xa6, 0x49, 0x66, 0x79, 0x6d, 0x24,
+        0xbe, 0xef, 0xbe, 0x93, 0x95, 0xed, 0x21, 0x40, 0xa, 0x56, 0x9c, 0x8f,
+        0x89, 0xd9, 0x9e, 0x1a, 0x72, 0xb2, 0xb0, 0x89, 0x54, 0x91, 0x2b, 0xde,
+        0xe4, 0x8a, 0xba, 0xb4, 0x9a, 0xde, 0x60, 0x2c, 0xc1, 0x14, 0x14, 0x28,
+        0x90, 0x5c, 0x8, 0xd4, 0x62, 0xd8, 0x95, 0x51, 0xc9, 0xa2, 0x72, 0x47,
+        0xf0, 0xb2, 0xb6, 0x34, 0x31, 0xe0, 0x2c, 0x53, 0x3f, 0xa8, 0xc5, 0xe5,
+        0x36, 0xef, 0x34, 0xf4, 0x21, 0x7e, 0xde, 0xc4, 0x54, 0x3e, 0x6a, 0xc2,
+        0x73, 0xac, 0xb5, 0xce, 0x19, 0xe7, 0xdd, 0xa7, 0x63, 0x96, 0x4a, 0x97,
+        0xb2, 0xaa, 0x4, 0xb6, 0xc2, 0x50, 0xc0, 0x29, 0x4, 0xbc, 0x33, 0xf,
+        0x2b, 0x58, 0xef, 0xdd,
+      ],
+      rk = [
+        0x163f29f8, 0x62874935, 0x55a4ee2b, 0x537f6bb0, 0x5cece99d, 0x962392c5,
+        0x229e1fef, 0x1c70ef8b, 0x7e9f2781, 0xdfdaf135, 0xf568e731, 0xea1ea917,
+        0x7ff9bc, 0x4dc8fa2f, 0xaa5ef1ef, 0x7ff1f8e3, 0x2a82c33e, 0xecd901f2,
+        0x41246414, 0xc3b093c0, 0xb8d080e, 0x2b5a94bd, 0xf27c6f7a, 0xd22b0f36,
+        0x2e45d880, 0x5a6c5d80, 0xea1cb4d7, 0x16f446fb, 0x1542e32b, 0x878e50e1,
+        0xbd45321e, 0xf5ea4603,
+      ],
+      sysParam = [0x57c4ff78, 0xa8f18ae4, 0xd2f1fce5, 0x340be533];
+    function sboxSubstitute(idx) {
+      var getString = getString;
+      return sbox[helpers[getString(0x75)](0xff, idx)];
     }
-    function _0x5b8224(_0x37e98e, _0x23d161, _0x48c5c8) {
-        var _0x196aca = _0x9bfe18;
-        for (i = 0x0,
-        ulbuf = new Array(0x24),
-        ulbuf[0x0] = _0x3131ed(_0x23d161, 0x0),
-        ulbuf[0x1] = _0x3131ed(_0x23d161, 0x4),
-        ulbuf[0x2] = _0x3131ed(_0x23d161, 0x8),
-        ulbuf[0x3] = _0x3131ed(_0x23d161, 0xc); i < 0x20; )
-            ulbuf[_0x3b243d[_0x196aca(0x99)](i, 0x4)] = (_0x9decdd = ulbuf[i],
-            _0x3e14c9 = ulbuf[i + 0x1],
-            _0x4c2c54 = ulbuf[i + 0x2],
-            _0x15769c = ulbuf[i + 0x3],
-            _0xed3d41 = _0x37e98e[i],
-            _0xff20bd = void 0x0,
-            _0x1ac222 = void 0x0,
-            _0x500073 = void 0x0,
-            _0x5e97e4 = void 0x0,
-            _0x9decdd ^ (_0xff20bd = _0x3b243d['RhYtT'](_0x3e14c9 ^ _0x4c2c54, _0x15769c) ^ _0xed3d41,
-            _0x500073 = new Array(0x4),
-            _0x5e97e4 = new Array(0x4),
-            _0xb34497(_0xff20bd, _0x500073, 0x0),
-            _0x5e97e4[0x0] = _0x14b674(_0x500073[0x0]),
-            _0x5e97e4[0x3] = _0x14b674(_0x500073[0x1]),
-            _0x5e97e4[0x1] = _0x14b674(_0x500073[0x2]),
-            _0x5e97e4[0x2] = _0x14b674(_0x500073[0x3]),
-            (_0x1ac222 = _0x3131ed(_0x5e97e4, 0x0)) ^ _0x178686(_0x1ac222, 0x2) ^ _0x178686(_0x1ac222, 0xa) ^ _0x178686(_0x1ac222, 0x12) ^ _0x178686(_0x1ac222, 0x18))),
-            i++;
-        var _0x9decdd, _0x3e14c9, _0x4c2c54, _0x15769c, _0xed3d41, _0xff20bd, _0x1ac222, _0x500073, _0x5e97e4;
-        _0x3b243d[_0x196aca(0xc5)](_0xb34497, ulbuf[0x23], _0x48c5c8, 0x0),
-        _0xb34497(ulbuf[0x22], _0x48c5c8, 0x4),
-        _0xb34497(ulbuf[0x21], _0x48c5c8, 0x8),
-        _0xb34497(ulbuf[0x20], _0x48c5c8, 0xc);
+    function sm4Round(sk, inBytes, outBytes) {
+      var getString = getString;
+      for (
+        i = 0x0,
+          ulbuf = new Array(0x24),
+          ulbuf[0x0] = bytesToUint32(inBytes, 0x0),
+          ulbuf[0x1] = bytesToUint32(inBytes, 0x4),
+          ulbuf[0x2] = bytesToUint32(inBytes, 0x8),
+          ulbuf[0x3] = bytesToUint32(inBytes, 0xc);
+        i < 0x20;
+      )
+        ((ulbuf[helpers[getString(0x99)](i, 0x4)] =
+          ((w0 = ulbuf[i]),
+          (w1 = ulbuf[i + 0x1]),
+          (w2 = ulbuf[i + 0x2]),
+          (w3 = ulbuf[i + 0x3]),
+          (ki = sk[i]),
+          (temp = void 0x0),
+          (x = void 0x0),
+          (sboxOut = void 0x0),
+          (result = void 0x0),
+          w0 ^
+            ((temp =
+              helpers["RhYtT"](w1 ^ w2, w3) ^ ki),
+            (sboxOut = new Array(0x4)),
+            (result = new Array(0x4)),
+            uint32ToBytes(temp, sboxOut, 0x0),
+            (result[0x0] = sboxSubstitute(sboxOut[0x0])),
+            (result[0x3] = sboxSubstitute(sboxOut[0x1])),
+            (result[0x1] = sboxSubstitute(sboxOut[0x2])),
+            (result[0x2] = sboxSubstitute(sboxOut[0x3])),
+            (x = bytesToUint32(result, 0x0)) ^
+              rotl(x, 0x2) ^
+              rotl(x, 0xa) ^
+              rotl(x, 0x12) ^
+              rotl(x, 0x18)))),
+          i++);
+      var w0, w1, w2, w3, ki, temp, x, sboxOut, result;
+      (helpers[getString(0xc5)](uint32ToBytes, ulbuf[0x23], outBytes, 0x0),
+        uint32ToBytes(ulbuf[0x22], outBytes, 0x4),
+        uint32ToBytes(ulbuf[0x21], outBytes, 0x8),
+        uint32ToBytes(ulbuf[0x20], outBytes, 0xc));
     }
-    function _0x122733(_0x1a4f6e) {
-        var _0x2791fe = _0x9bfe18, _0x297873, _0x343ef9, _0x2e7db6 = new Array();
-        _0x297873 = _0x1a4f6e['length'];
-        for (var _0x3ec738 = 0x0; _0x3ec738 < _0x297873; _0x3ec738++)
-            (_0x343ef9 = _0x1a4f6e['charCodeAt'](_0x3ec738)) >= 0x10000 && _0x3b243d[_0x2791fe(0x9f)](_0x343ef9, 0x10ffff) ? (_0x2e7db6[_0x2791fe(0xbe)](_0x3b243d['cWahB'](_0x343ef9 >> 0x12, 0x7) | 0xf0),
-            _0x2e7db6[_0x2791fe(0xbe)](_0x3b243d[_0x2791fe(0xd2)](_0x343ef9 >> 0xc & 0x3f, 0x80)),
-            _0x2e7db6['push'](_0x343ef9 >> 0x6 & 0x3f | 0x80),
-            _0x2e7db6['push'](0x3f & _0x343ef9 | 0x80)) : _0x343ef9 >= 0x800 && _0x343ef9 <= 0xffff ? (_0x2e7db6[_0x2791fe(0xbe)](_0x343ef9 >> 0xc & 0xf | 0xe0),
-            _0x2e7db6['push'](_0x3b243d[_0x2791fe(0x79)](_0x343ef9, 0x6) & 0x3f | 0x80),
-            _0x2e7db6['push'](_0x3b243d[_0x2791fe(0x9d)](0x3f, _0x343ef9) | 0x80)) : _0x343ef9 >= 0x80 && _0x343ef9 <= 0x7ff ? (_0x2e7db6['push'](_0x343ef9 >> 0x6 & 0x1f | 0xc0),
-            _0x2e7db6[_0x2791fe(0xbe)](0x3f & _0x343ef9 | 0x80)) : _0x2e7db6[_0x2791fe(0xbe)](0xff & _0x343ef9);
-        return _0x2e7db6;
+    function stringToUtf8Bytes(str) {
+      var getString = getString,
+        charCode,
+        utf8Bytes = new Array();
+      charCode = str["length"];
+      for (var i = 0x0; i < charCode; i++)
+        (charCode = str["charCodeAt"](i)) >= 0x10000 &&
+        helpers[getString(0x9f)](charCode, 0x10ffff)
+          ? (utf8Bytes[getString(0xbe)](
+              helpers["cWahB"](charCode >> 0x12, 0x7) | 0xf0,
+            ),
+            utf8Bytes[getString(0xbe)](
+              helpers[getString(0xd2)]((charCode >> 0xc) & 0x3f, 0x80),
+            ),
+            utf8Bytes["push"](((charCode >> 0x6) & 0x3f) | 0x80),
+            utf8Bytes["push"]((0x3f & charCode) | 0x80))
+          : charCode >= 0x800 && charCode <= 0xffff
+            ? (utf8Bytes[getString(0xbe)](((charCode >> 0xc) & 0xf) | 0xe0),
+              utf8Bytes["push"](
+                (helpers[getString(0x79)](charCode, 0x6) & 0x3f) | 0x80,
+              ),
+              utf8Bytes["push"](
+                helpers[getString(0x9d)](0x3f, charCode) | 0x80,
+              ))
+            : charCode >= 0x80 && charCode <= 0x7ff
+              ? (utf8Bytes["push"](((charCode >> 0x6) & 0x1f) | 0xc0),
+                utf8Bytes[getString(0xbe)]((0x3f & charCode) | 0x80))
+              : utf8Bytes[getString(0xbe)](0xff & charCode);
+      return utf8Bytes;
     }
-    window['MuData_KXC'] = function(_0x297b92, _0x37831a) {
-        var _0x467e9a = _0x9bfe18
-          , _0x30d9bf = {};
-        _0x30d9bf[_0x467e9a(0x9a)] = function(_0x2147e4, _0x357bb2) {
-            return _0x2147e4 & _0x357bb2;
-        }
-        ,
-        _0x30d9bf['IZQra'] = function(_0x2d6deb, _0x40be4b) {
-            return _0x2d6deb === _0x40be4b;
-        }
-        ,
-        _0x30d9bf[_0x467e9a(0x8c)] = _0x467e9a(0xb8),
-        _0x30d9bf[_0x467e9a(0x7c)] = function(_0xdec6ad, _0x56a982) {
-            return _0xdec6ad - _0x56a982;
-        }
-        ,
-        _0x30d9bf[_0x467e9a(0x73)] = function(_0x56a6fc, _0x555291) {
-            return _0x56a6fc < _0x555291;
-        }
-        ;
-        var _0x1f80a9 = _0x30d9bf;
-        try {
-            var _0x1bd97e = new _0x5910d5();
-            if (_0x1bd97e[_0x467e9a(0xd1)] = !0x0,
-            void 0x0 !== _0x37831a)
-                var _0xfbda96 = _0x122733(_0x37831a);
-            else
-                _0xfbda96 = _0x122733(_0x467e9a(0xc6));
-            !function(_0x532b57, _0x2b5eee) {
-                var _0xf125 = _0x467e9a
-                  , _0xc8ad01 = {
-                    'MOEGp': function(_0x2631eb, _0x2ce402, _0x55370e) {
-                        return _0x2631eb(_0x2ce402, _0x55370e);
-                    },
-                    'lwNTa': function(_0x53bea5, _0x3c22c6) {
-                        return _0x53bea5 ^ _0x3c22c6;
-                    },
-                    'qIrif': function(_0x328dcf, _0x48648c, _0x53ddcd, _0x154c32) {
-                        return _0x328dcf(_0x48648c, _0x53ddcd, _0x154c32);
-                    },
-                    'kSKrv': function(_0x241a3a, _0xd61cb0) {
-                        return _0x241a3a(_0xd61cb0);
-                    },
-                    'DKKEY': function(_0xf564ab, _0x2199b2, _0x499c14) {
-                        return _0xf564ab(_0x2199b2, _0x499c14);
-                    }
-                };
-                null == _0x532b57 && Error(_0xf125(0x92)),
-                null != _0x2b5eee && 0x10 == _0x2b5eee['length'] || Error('yh\x20error!'),
-                function(_0x522a10, _0x23efd4) {
-                    var _0x91fdd7 = _0xf125;
-                    if ('yBXdY' === _0x91fdd7(0xae)) {
-                        var _0x586779, _0x1899e0, _0x49c7a2, _0x4bd75f, _0x2e88e6 = new Array(0x4), _0x4ddcea = new Array(0x24), _0x226bf8 = 0x0;
-                        for (_0x2e88e6[0x0] = _0x3131ed(_0x23efd4, 0x0),
-                        _0x2e88e6[0x1] = _0x3131ed(_0x23efd4, 0x4),
-                        _0x2e88e6[0x2] = _0xc8ad01[_0x91fdd7(0xc3)](_0x3131ed, _0x23efd4, 0x8),
-                        _0x2e88e6[0x3] = _0x3131ed(_0x23efd4, 0xc),
-                        _0x4ddcea[0x0] = _0x2e88e6[0x0] ^ _0x44b869[0x0],
-                        _0x4ddcea[0x1] = _0x2e88e6[0x1] ^ _0x44b869[0x1],
-                        _0x4ddcea[0x2] = _0x2e88e6[0x2] ^ _0x44b869[0x2],
-                        _0x4ddcea[0x3] = _0x2e88e6[0x3] ^ _0x44b869[0x3]; _0x226bf8 < 0x20; _0x226bf8++)
-                            _0x4ddcea[_0x226bf8 + 0x4] = _0xc8ad01[_0x91fdd7(0x72)](_0x4ddcea[_0x226bf8], (_0x586779 = _0x4ddcea[_0x226bf8 + 0x1] ^ _0x4ddcea[_0x226bf8 + 0x2] ^ _0x4ddcea[_0x226bf8 + 0x3] ^ _0xe018f[_0x226bf8],
-                            _0x4bd75f = void 0x0,
-                            _0x49c7a2 = new Array(0x4),
-                            _0x4bd75f = new Array(0x4),
-                            _0xc8ad01[_0x91fdd7(0xb3)](_0xb34497, _0x586779, _0x49c7a2, 0x0),
-                            _0x4bd75f[0x0] = _0xc8ad01[_0x91fdd7(0x81)](_0x14b674, _0x49c7a2[0x0]),
-                            _0x4bd75f[0x1] = _0x14b674(_0x49c7a2[0x1]),
-                            _0x4bd75f[0x2] = _0x14b674(_0x49c7a2[0x2]),
-                            _0x4bd75f[0x3] = _0x14b674(_0x49c7a2[0x3]),
-                            (_0x1899e0 = _0x3131ed(_0x4bd75f, 0x0)) ^ _0xc8ad01[_0x91fdd7(0xaa)](_0x178686, _0x1899e0, 0xd) ^ _0x178686(_0x1899e0, 0x17))),
-                            _0x522a10[_0x226bf8] = _0x4ddcea[_0x226bf8 + 0x4];
-                    } else {
-                        if (_0x81797a) {
-                            var _0x3f69a7 = _0x4f32ee['apply'](_0x9ec7d1, arguments);
-                            return _0x5f004b = null,
-                            _0x3f69a7;
-                        }
-                    }
-                }(_0x532b57['sk'], _0x2b5eee),
-                _0x532b57['sk'] = _0x532b57['sk'][_0xf125(0xbf)]();
-            }(_0x1bd97e, _0xfbda96);
-            var _0x279094 = function(_0x25cc6c, _0x28cd16) {
-                var _0xd55b24 = _0x467e9a;
-                _0x3b243d[_0xd55b24(0xaf)](null, _0x28cd16) | '' == _0x28cd16 && Error(_0x3b243d[_0xd55b24(0xa8)]);
-                for (var _0x43bf70 = _0x28cd16[_0xd55b24(0x88)], _0x1012ab = [], _0x14339d = 0x0; _0x14339d < _0x43bf70; _0x14339d += 0x10) {
-                    var _0x36f589 = []
-                      , _0x591950 = [];
-                    _0x36f589['push'](_0x28cd16[_0x14339d + 0x0], _0x28cd16[_0x14339d + 0x1], _0x28cd16[_0x3b243d['nQRQN'](_0x14339d, 0x2)], _0x28cd16[_0x3b243d['nQRQN'](_0x14339d, 0x3)], _0x28cd16[_0x14339d + 0x4], _0x28cd16[_0x3b243d[_0xd55b24(0xab)](_0x14339d, 0x5)], _0x28cd16[_0x14339d + 0x6], _0x28cd16[_0x14339d + 0x7], _0x28cd16[_0x3b243d['AaKfN'](_0x14339d, 0x8)], _0x28cd16[_0x14339d + 0x9], _0x28cd16[_0x14339d + 0xa], _0x28cd16[_0x14339d + 0xb], _0x28cd16[_0x14339d + 0xc], _0x28cd16[_0x14339d + 0xd], _0x28cd16[_0x3b243d['HybxM'](_0x14339d, 0xe)], _0x28cd16[_0x14339d + 0xf]),
-                    _0x5b8224(_0x25cc6c['sk'], _0x36f589, _0x591950),
-                    _0x1012ab = _0x1012ab[_0xd55b24(0x86)](_0x591950);
+    window["MuData_KXC"] = function (ciphertext, key) {
+      var getString = getString,
+        localHelpers = {};
+      ((localHelpers[getString(0x9a)] = function (a, b) {
+        return a & b;
+      }),
+        (localHelpers["IZQra"] = function (a, b) {
+          return a === b;
+        }),
+        (localHelpers[getString(0x8c)] = getString(0xb8)),
+        (localHelpers[getString(0x7c)] = function (a, b) {
+          return a - b;
+        }),
+        (localHelpers[getString(0x73)] = function (a, b) {
+          return a < b;
+        }));
+      var h = localHelpers;
+      try {
+        var ctx = new SM4Context();
+        if (((ctx[getString(0xd1)] = !0x0), void 0x0 !== key))
+          var keyBytes = stringToUtf8Bytes(key);
+        else keyBytes = stringToUtf8Bytes(getString(0xc6));
+        !(function (ctx, keyBytes) {
+          var getString = getString,
+            keyExpandHelpers = {
+              MOEGp: function (fn, a, b) {
+                return fn(a, b);
+              },
+              lwNTa: function (a, b) {
+                return a ^ b;
+              },
+              qIrif: function (fn, a, b, c) {
+                return fn(a, b, c);
+              },
+              kSKrv: function (fn, a) {
+                return fn(a);
+              },
+              DKKEY: function (fn, a, b) {
+                return fn(a, b);
+              },
+            };
+          (null == ctx && Error(getString(0x92)),
+            (null != keyBytes && 0x10 == keyBytes["length"]) ||
+              Error("yh\x20error!"),
+            (function (sk, keyBytes) {
+              var getString = getString;
+              if ("yBXdY" === getString(0xae)) {
+                var w0, w1, w2, w3, temp,
+                  x = new Array(0x4),
+                  state = new Array(0x24),
+                  i = 0x0;
+                for (
+                  x[0x0] = bytesToUint32(keyBytes, 0x0),
+                    x[0x1] = bytesToUint32(keyBytes, 0x4),
+                    x[0x2] = keyExpandHelpers[getString(0xc3)](
+                      bytesToUint32,
+                      keyBytes,
+                      0x8,
+                    ),
+                    x[0x3] = bytesToUint32(keyBytes, 0xc),
+                    state[0x0] = x[0x0] ^ sysParam[0x0],
+                    state[0x1] = x[0x1] ^ sysParam[0x1],
+                    state[0x2] = x[0x2] ^ sysParam[0x2],
+                    state[0x3] = x[0x3] ^ sysParam[0x3];
+                  i < 0x20;
+                  i++
+                )
+                  ((state[i + 0x4] = keyExpandHelpers[getString(0x72)](
+                    state[i],
+                    ((w0 =
+                      state[i + 0x1] ^
+                      state[i + 0x2] ^
+                      state[i + 0x3] ^
+                      rk[i]),
+                    (temp = void 0x0),
+                    (w2 = new Array(0x4)),
+                    (temp = new Array(0x4)),
+                    keyExpandHelpers[getString(0xb3)](
+                      uint32ToBytes,
+                      w0,
+                      w2,
+                      0x0,
+                    ),
+                    (temp[0x0] = keyExpandHelpers[getString(0x81)](
+                      sboxSubstitute,
+                      w2[0x0],
+                    )),
+                    (temp[0x1] = sboxSubstitute(w2[0x1])),
+                    (temp[0x2] = sboxSubstitute(w2[0x2])),
+                    (temp[0x3] = sboxSubstitute(w2[0x3])),
+                    (w1 = bytesToUint32(temp, 0x0)) ^
+                      keyExpandHelpers[getString(0xaa)](rotl, w1, 0xd) ^
+                      rotl(w1, 0x17)),
+                  )),
+                    (sk[i] = state[i + 0x4]));
+              } else {
+                if (dummyCond) {
+                  var result = dummyFunc["apply"](dummyCtx, arguments);
+                  return ((dummyFn = null), result);
                 }
-                return _0x25cc6c['isPadding'] && (_0x1012ab = function(_0x4acab6) {
-                    var _0x2d6fd7 = _0xd55b24
-                      , _0x930725 = {
-                        'vFDlr': function(_0x2adef1, _0x966a7e) {
-                            return _0x2adef1 | _0x966a7e;
-                        },
-                        'tIwHA': function(_0x190db7, _0x2106c2) {
-                            var _0x160333 = a0_0xf422;
-                            return _0x1f80a9[_0x160333(0x9a)](_0x190db7, _0x2106c2);
-                        },
-                        'YSDyK': function(_0x2502fd, _0x4b0c81) {
-                            return _0x2502fd >> _0x4b0c81;
-                        },
-                        'tTuzz': function(_0x589363, _0x327e02) {
-                            return _0x589363 >> _0x327e02;
-                        },
-                        'hcypX': function(_0x29e691, _0x558ccc) {
-                            return _0x29e691 >= _0x558ccc;
-                        }
-                    };
-                    if (_0x1f80a9[_0x2d6fd7(0xb7)](_0x1f80a9[_0x2d6fd7(0x8c)], _0x2d6fd7(0xc8))) {
-                        var _0x1755e1, _0x1c2749, _0x2f3277 = new _0x2aeaea();
-                        _0x1755e1 = _0x427144[_0x2d6fd7(0x88)];
-                        for (var _0x252668 = 0x0; _0x252668 < _0x1755e1; _0x252668++)
-                            (_0x1c2749 = _0x286272[_0x2d6fd7(0x78)](_0x252668)) >= 0x10000 && _0x1c2749 <= 0x10ffff ? (_0x2f3277['push'](_0x930725['vFDlr'](_0x1c2749 >> 0x12 & 0x7, 0xf0)),
-                            _0x2f3277[_0x2d6fd7(0xbe)](_0x930725[_0x2d6fd7(0xbc)](_0x930725[_0x2d6fd7(0xa5)](_0x1c2749, 0xc), 0x3f) | 0x80),
-                            _0x2f3277[_0x2d6fd7(0xbe)](_0x930725[_0x2d6fd7(0x7f)](_0x930725[_0x2d6fd7(0xbd)](_0x1c2749, 0x6) & 0x3f, 0x80)),
-                            _0x2f3277['push'](0x3f & _0x1c2749 | 0x80)) : _0x1c2749 >= 0x800 && _0x1c2749 <= 0xffff ? (_0x2f3277[_0x2d6fd7(0xbe)](_0x930725[_0x2d6fd7(0x7f)](_0x1c2749 >> 0xc & 0xf, 0xe0)),
-                            _0x2f3277[_0x2d6fd7(0xbe)](_0x930725[_0x2d6fd7(0x7f)](_0x1c2749 >> 0x6 & 0x3f, 0x80)),
-                            _0x2f3277[_0x2d6fd7(0xbe)](0x3f & _0x1c2749 | 0x80)) : _0x930725[_0x2d6fd7(0xa1)](_0x1c2749, 0x80) && _0x1c2749 <= 0x7ff ? (_0x2f3277['push'](_0x930725[_0x2d6fd7(0x7f)](_0x1c2749 >> 0x6 & 0x1f, 0xc0)),
-                            _0x2f3277[_0x2d6fd7(0xbe)](0x3f & _0x1c2749 | 0x80)) : _0x2f3277[_0x2d6fd7(0xbe)](0xff & _0x1c2749);
-                        return _0x2f3277;
-                    } else {
-                        if (null == _0x4acab6)
-                            return null;
-                        var _0x7014ec = [];
-                        _0x7014ec = _0x7014ec[_0x2d6fd7(0x86)](_0x4acab6);
-                        for (var _0x351116 = _0x4acab6[_0x1f80a9[_0x2d6fd7(0x7c)](_0x4acab6[_0x2d6fd7(0x88)], 0x1)], _0x88e4f5 = 0x0; _0x1f80a9[_0x2d6fd7(0x73)](_0x88e4f5, _0x351116); _0x88e4f5++)
-                            _0x7014ec['pop']();
-                        return _0x7014ec;
-                    }
-                }(_0x1012ab)),
-                _0x1012ab;
-            }(_0x1bd97e, base64js[_0x467e9a(0xca)](_0x297b92));
-            return function(_0x224181) {
-                var _0x13d72d = _0x467e9a
-                  , _0x1298d6 = {
-                    'SaSUF': function(_0x175363, _0x480f4d) {
-                        var _0x3ee704 = a0_0xf422;
-                        return _0x3b243d[_0x3ee704(0xb5)](_0x175363, _0x480f4d);
+              }
+            })(ctx["sk"], keyBytes),
+            (ctx["sk"] = ctx["sk"][getString(0xbf)]()));
+        })(ctx, keyBytes);
+        var decrypted = (function (ctx, inputBytes) {
+          var getString = getString;
+          helpers[getString(0xaf)](null, inputBytes) | ("" == inputBytes) &&
+            Error(helpers[getString(0xa8)]);
+          for (
+            var inputLen = inputBytes[getString(0x88)],
+              outputBlocks = [],
+              blockOffset = 0x0;
+            blockOffset < inputLen;
+            blockOffset += 0x10
+          ) {
+            var inBlock = [],
+              outBlock = [];
+            (inBlock["push"](
+              inputBytes[blockOffset + 0x0],
+              inputBytes[blockOffset + 0x1],
+              inputBytes[helpers["nQRQN"](blockOffset, 0x2)],
+              inputBytes[helpers["nQRQN"](blockOffset, 0x3)],
+              inputBytes[blockOffset + 0x4],
+              inputBytes[helpers[getString(0xab)](blockOffset, 0x5)],
+              inputBytes[blockOffset + 0x6],
+              inputBytes[blockOffset + 0x7],
+              inputBytes[helpers["AaKfN"](blockOffset, 0x8)],
+              inputBytes[blockOffset + 0x9],
+              inputBytes[blockOffset + 0xa],
+              inputBytes[blockOffset + 0xb],
+              inputBytes[blockOffset + 0xc],
+              inputBytes[blockOffset + 0xd],
+              inputBytes[helpers["HybxM"](blockOffset, 0xe)],
+              inputBytes[blockOffset + 0xf],
+            ),
+              sm4Round(ctx["sk"], inBlock, outBlock),
+              (outputBlocks = outputBlocks[getString(0x86)](outBlock)));
+          }
+          return (
+            ctx["isPadding"] &&
+              (outputBlocks = (function (data) {
+                var getString = getString,
+                  unpadHelpers = {
+                    vFDlr: function (a, b) {
+                      return a | b;
                     },
-                    'vkJIj': function(_0x355266, _0x385624) {
-                        return _0x355266(_0x385624);
+                    tIwHA: function (a, b) {
+                      var getString = getString;
+                      return h[getString(0x9a)](a, b);
                     },
-                    'NHXQh': _0x13d72d(0x94),
-                    'zOfzi': function(_0x45a2a9, _0xd845ce) {
-                        return _0x45a2a9 + _0xd845ce;
+                    YSDyK: function (a, b) {
+                      return a >> b;
                     },
-                    'khEoj': function(_0x5620d2, _0x360e7d) {
-                        return _0x5620d2 + _0x360e7d;
-                    }
-                };
-                if (_0x13d72d(0xa4) === _0x13d72d(0x83)) {
-                    null == _0x338bec | '' == _0x35ec11 && _0x1298d6['vkJIj'](_0x5c0280, _0x1298d6[_0x13d72d(0x9b)]);
-                    for (var _0x30a9d4 = _0x289a73[_0x13d72d(0x88)], _0x30e88c = [], _0x3aeb50 = 0x0; _0x3aeb50 < _0x30a9d4; _0x3aeb50 += 0x10) {
-                        var _0x533c74 = []
-                          , _0x2ceb64 = [];
-                        _0x533c74[_0x13d72d(0xbe)](_0x5422bd[_0x3aeb50 + 0x0], _0x24befe[_0x3aeb50 + 0x1], _0x4087f1[_0x1298d6[_0x13d72d(0xcf)](_0x3aeb50, 0x2)], _0xfa0854[_0x3aeb50 + 0x3], _0x58fe96[_0x3aeb50 + 0x4], _0x110e3a[_0x1298d6[_0x13d72d(0xcf)](_0x3aeb50, 0x5)], _0xebb6ab[_0x1298d6[_0x13d72d(0xcf)](_0x3aeb50, 0x6)], _0x2f8a44[_0x1298d6[_0x13d72d(0xcf)](_0x3aeb50, 0x7)], _0x42b1ff[_0x3aeb50 + 0x8], _0xbd41aa[_0x3aeb50 + 0x9], _0x5da808[_0x3aeb50 + 0xa], _0x4959a8[_0x3aeb50 + 0xb], _0x71fc3d[_0x3aeb50 + 0xc], _0x39d312[_0x1298d6[_0x13d72d(0xb6)](_0x3aeb50, 0xd)], _0x52f374[_0x3aeb50 + 0xe], _0x2eecf0[_0x3aeb50 + 0xf]),
-                        _0x1e3e7e(_0x209b74['sk'], _0x533c74, _0x2ceb64),
-                        _0x30e88c = _0x30e88c[_0x13d72d(0x86)](_0x2ceb64);
-                    }
-                    return _0x56df2e[_0x13d72d(0xd1)] && (_0x30e88c = function(_0x1d7c43) {
-                        var _0x484599 = _0x13d72d
-                          , _0x5696a9 = '0|4|2|1|3'['split']('|')
-                          , _0x4b67b0 = 0x0;
-                        while (!![]) {
-                            switch (_0x5696a9[_0x4b67b0++]) {
-                            case '0':
-                                if (null == _0x1d7c43)
-                                    return null;
-                                continue;
-                            case '1':
-                                for (var _0x3aae26 = _0x1d7c43[_0x1298d6[_0x484599(0x7a)](_0x1d7c43[_0x484599(0x88)], 0x1)], _0x12c53a = 0x0; _0x12c53a < _0x3aae26; _0x12c53a++)
-                                    _0x1b57c4[_0x484599(0xc0)]();
-                                continue;
-                            case '2':
-                                _0x1b57c4 = _0x1b57c4[_0x484599(0x86)](_0x1d7c43);
-                                continue;
-                            case '3':
-                                return _0x1b57c4;
-                            case '4':
-                                var _0x1b57c4 = [];
-                                continue;
-                            }
-                            break;
-                        }
-                    }(_0x30e88c)),
-                    _0x30e88c;
+                    tTuzz: function (a, b) {
+                      return a >> b;
+                    },
+                    hcypX: function (a, b) {
+                      return a >= b;
+                    },
+                  };
+                if (
+                  h[getString(0xb7)](
+                    h[getString(0x8c)],
+                    getString(0xc8),
+                  )
+                ) {
+                  var charCode, len,
+                    utf8Bytes = new dummyArr();
+                  charCode = dummyArr[getString(0x88)];
+                  for (var i = 0x0; i < charCode; i++)
+                    (len = dummyArr[getString(0x78)](i)) >=
+                      0x10000 && len <= 0x10ffff
+                      ? (utf8Bytes["push"](
+                          unpadHelpers["vFDlr"]((len >> 0x12) & 0x7, 0xf0),
+                        ),
+                        utf8Bytes[getString(0xbe)](
+                          unpadHelpers[getString(0xbc)](
+                            unpadHelpers[getString(0xa5)](len, 0xc),
+                            0x3f,
+                          ) | 0x80,
+                        ),
+                        utf8Bytes[getString(0xbe)](
+                          unpadHelpers[getString(0x7f)](
+                            unpadHelpers[getString(0xbd)](len, 0x6) & 0x3f,
+                            0x80,
+                          ),
+                        ),
+                        utf8Bytes["push"]((0x3f & len) | 0x80))
+                      : len >= 0x800 && len <= 0xffff
+                        ? (utf8Bytes[getString(0xbe)](
+                            unpadHelpers[getString(0x7f)](
+                              (len >> 0xc) & 0xf,
+                              0xe0,
+                            ),
+                          ),
+                          utf8Bytes[getString(0xbe)](
+                            unpadHelpers[getString(0x7f)](
+                              (len >> 0x6) & 0x3f,
+                              0x80,
+                            ),
+                          ),
+                          utf8Bytes[getString(0xbe)]((0x3f & len) | 0x80))
+                        : unpadHelpers[getString(0xa1)](len, 0x80) &&
+                            len <= 0x7ff
+                          ? (utf8Bytes["push"](
+                              unpadHelpers[getString(0x7f)](
+                                (len >> 0x6) & 0x1f,
+                                0xc0,
+                              ),
+                            ),
+                            utf8Bytes[getString(0xbe)](
+                              (0x3f & len) | 0x80,
+                            ))
+                          : utf8Bytes[getString(0xbe)](0xff & len);
+                  return utf8Bytes;
                 } else {
-                    for (var _0x5afe0e = '', _0x540b99 = new Uint8Array(_0x224181), _0x1dd03c = _0x540b99[_0x13d72d(0xa7)], _0x38efc7 = 0x0; _0x3b243d[_0x13d72d(0x74)](_0x38efc7, _0x1dd03c); _0x38efc7++)
-                        _0x5afe0e += String[_0x13d72d(0xad)](_0x540b99[_0x38efc7]);
-                    return _0x3b243d[_0x13d72d(0x96)](decodeURIComponent, escape(_0x5afe0e));
+                  if (null == data) return null;
+                  var unpadded = [];
+                  unpadded = unpadded[getString(0x86)](data);
+                  for (
+                    var padLen =
+                        data[
+                          h[getString(0x7c)](
+                            data[getString(0x88)],
+                            0x1,
+                          )
+                        ],
+                      i = 0x0;
+                    h[getString(0x73)](i, padLen);
+                    i++
+                  )
+                    unpadded["pop"]();
+                  return unpadded;
                 }
-            }(_0x279094);
-        } catch (_0x3dc2c7) {
-            return Error(_0x3dc2c7['message']),
-            null;
-        }
-    }
-    ;
-}()));
+              })(outputBlocks)),
+            outputBlocks
+          );
+        })(ctx, base64js[getString(0xca)](ciphertext));
+        return (function (bytes) {
+          var getString = getString,
+            resultHelpers = {
+              SaSUF: function (a, b) {
+                var getString = getString;
+                return helpers[getString(0xb5)](a, b);
+              },
+              vkJIj: function (fn, a) {
+                return fn(a);
+              },
+              NHXQh: getString(0x94),
+              zOfzi: function (a, b) {
+                return a + b;
+              },
+              khEoj: function (a, b) {
+                return a + b;
+              },
+            };
+          if (getString(0xa4) === getString(0x83)) {
+            (null == dummyInput) | ("" == dummyStr) &&
+              resultHelpers["vkJIj"](dummyFunc, resultHelpers[getString(0x9b)]);
+            for (
+              var len = dummyArr[getString(0x88)],
+                blocks = [],
+                i = 0x0;
+              i < len;
+              i += 0x10
+            ) {
+              var inBlock = [],
+                outBlock = [];
+              (inBlock[getString(0xbe)](
+                dummyBytes[i + 0x0],
+                dummyBytes[i + 0x1],
+                dummyBytes[resultHelpers[getString(0xcf)](i, 0x2)],
+                dummyBytes[i + 0x3],
+                dummyBytes[i + 0x4],
+                dummyBytes[resultHelpers[getString(0xcf)](i, 0x5)],
+                dummyBytes[resultHelpers[getString(0xcf)](i, 0x6)],
+                dummyBytes[resultHelpers[getString(0xcf)](i, 0x7)],
+                dummyBytes[i + 0x8],
+                dummyBytes[i + 0x9],
+                dummyBytes[i + 0xa],
+                dummyBytes[i + 0xb],
+                dummyBytes[i + 0xc],
+                dummyBytes[resultHelpers[getString(0xb6)](i, 0xd)],
+                dummyBytes[i + 0xe],
+                dummyBytes[i + 0xf],
+              ),
+                dummyFunc(dummyCtx["sk"], inBlock, outBlock),
+                (blocks = blocks[getString(0x86)](outBlock)));
+            }
+            return (
+              dummyCtx[getString(0xd1)] &&
+                (blocks = (function (data) {
+                  var getString = getString,
+                    caseArr = "0|4|2|1|3"["split"]("|"),
+                    caseIdx = 0x0;
+                  while (!![]) {
+                    switch (caseArr[caseIdx++]) {
+                      case "0":
+                        if (null == data) return null;
+                        continue;
+                      case "1":
+                        for (
+                          var padLen =
+                              data[
+                                resultHelpers[getString(0x7a)](
+                                  data[getString(0x88)],
+                                  0x1,
+                                )
+                              ],
+                            i = 0x0;
+                          i < padLen;
+                          i++
+                        )
+                          dummyArr[getString(0xc0)]();
+                        continue;
+                      case "2":
+                        dummyArr = dummyArr[getString(0x86)](data);
+                        continue;
+                      case "3":
+                        return dummyArr;
+                      case "4":
+                        var dummyArr = [];
+                        continue;
+                    }
+                    break;
+                  }
+                })(blocks)),
+              blocks
+            );
+          } else {
+            for (
+              var str = "",
+                uint8Array = new Uint8Array(bytes),
+                arrLen = uint8Array[getString(0xa7)],
+                i = 0x0;
+              helpers[getString(0x74)](i, arrLen);
+              i++
+            )
+              str += String[getString(0xad)](uint8Array[i]);
+            return helpers[getString(0x96)](
+              decodeURIComponent,
+              escape(str),
+            );
+          }
+        })(decrypted);
+      } catch (e) {
+        return (Error(e["message"]), null);
+      }
+    };
+  })());
 function loadAESDecryptStr(str) {
-    var result = MuData_KXC(str, '1F3uPfGyhj3uSnfW');
-    return result;
+  var result = MuData_KXC(str, "1F3uPfGyhj3uSnfW");
+  return result;
 }
